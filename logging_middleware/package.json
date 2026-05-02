@@ -1,0 +1,18 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware for the campus notification system.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --check index.js && node --check logger.js && node --check config.js"
+  },
+  "keywords": [
+    "logging",
+    "middleware",
+    "campus",
+    "notifications"
+  ],
+  "author": "",
+  "license": "MIT"
+}
